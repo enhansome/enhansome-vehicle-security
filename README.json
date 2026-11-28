@@ -19,7 +19,7 @@
             "open_issues": 6,
             "owner": "iDoka",
             "repo": "awesome-canbus",
-            "stars": 3589,
+            "stars": 3591,
             "topics": [
               "automotive",
               "automotive-security",
@@ -110,7 +110,7 @@
                 "open_issues": 1,
                 "owner": "udacity",
                 "repo": "self-driving-car",
-                "stars": 6315,
+                "stars": 6314,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:42:30.094Z"
@@ -138,7 +138,7 @@
                 "open_issues": 8,
                 "owner": "jaredthecoder",
                 "repo": "awesome-vehicle-security",
-                "stars": 4803,
+                "stars": 4805,
                 "topics": [
                   "automotive",
                   "awesome",
@@ -378,11 +378,11 @@
                 "id": 74627617,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T22:04:23Z",
-                "open_issues": 154,
+                "last_commit": "2026-11-28T21:41:45Z",
+                "open_issues": 159,
                 "owner": "commaai",
                 "repo": "openpilot",
-                "stars": 64246,
+                "stars": 64256,
                 "topics": [
                   "advanced-driver-assistance-systems",
                   "driver-assistance-systems",
@@ -425,10 +425,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-24T03:30:43Z",
-                "open_issues": 87,
+                "open_issues": 88,
                 "owner": "hypery11",
                 "repo": "flipper-tesla-fsd",
-                "stars": 1479,
+                "stars": 1498,
                 "topics": [
                   "automotive",
                   "autopilot",
@@ -891,7 +891,7 @@
                     "open_issues": 88,
                     "owner": "cantools",
                     "repo": "cantools",
-                    "stars": 2332,
+                    "stars": 2331,
                     "topics": [
                       "arxml",
                       "can-bus",
@@ -916,7 +916,7 @@
                     "id": 69090889,
                     "language": "Python",
                     "license": "LGPL-3.0",
-                    "last_commit": "2026-11-27T09:24:19Z",
+                    "last_commit": "2026-11-28T17:02:27Z",
                     "open_issues": 263,
                     "owner": "hardbyte",
                     "repo": "python-can",
@@ -944,7 +944,7 @@
                     "open_issues": 97,
                     "owner": "brendan-w",
                     "repo": "python-OBD",
-                    "stars": 1335,
+                    "stars": 1337,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:42:30.094Z"
@@ -1075,8 +1075,8 @@
                     "id": 1138269866,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T22:22:08Z",
-                    "open_issues": 74,
+                    "last_commit": "2026-11-28T18:14:25Z",
+                    "open_issues": 75,
                     "owner": "jumpstarter-dev",
                     "repo": "jumpstarter",
                     "stars": 237,
@@ -1351,7 +1351,7 @@
                 "open_issues": 72,
                 "owner": "carpedm20",
                 "repo": "awesome-hacking",
-                "stars": 17593,
+                "stars": 17597,
                 "topics": [
                   "awesome",
                   "hacking"
@@ -1372,10 +1372,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-01-11T02:00:26Z",
-                "open_issues": 428,
+                "open_issues": 430,
                 "owner": "sbilly",
                 "repo": "awesome-security",
-                "stars": 15183,
+                "stars": 15184,
                 "topics": [
                   "awesome-list",
                   "security"
@@ -1399,7 +1399,7 @@
                 "open_issues": 25,
                 "owner": "rshipp",
                 "repo": "awesome-malware-analysis",
-                "stars": 14475,
+                "stars": 14476,
                 "topics": [
                   "analysis-framework",
                   "automated-analysis",
@@ -1440,7 +1440,7 @@
                 "open_issues": 75,
                 "owner": "apsdehal",
                 "repo": "awesome-ctf",
-                "stars": 12030,
+                "stars": 12033,
                 "topics": [
                   "awesome",
                   "ctf",
@@ -1466,7 +1466,7 @@
                 "open_issues": 40,
                 "owner": "paralax",
                 "repo": "awesome-honeypots",
-                "stars": 10697,
+                "stars": 10698,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1490,10 +1490,10 @@
                 "language": "Makefile",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-24T23:02:31Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "ashishb",
                 "repo": "android-security-awesome",
-                "stars": 9865,
+                "stars": 9864,
                 "topics": [
                   "android",
                   "awesome",
@@ -1517,10 +1517,10 @@
                 "language": null,
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T11:28:53Z",
-                "open_issues": 120,
+                "open_issues": 122,
                 "owner": "meirwah",
                 "repo": "awesome-incident-response",
-                "stars": 9614,
+                "stars": 9617,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1547,10 +1547,10 @@
                 "language": "PHP",
                 "license": "MIT",
                 "last_commit": "2026-11-25T07:52:42Z",
-                "open_issues": 49,
+                "open_issues": 50,
                 "owner": "paragonie",
                 "repo": "awesome-appsec",
-                "stars": 7159,
+                "stars": 7160,
                 "topics": [
                   "application-security",
                   "curated",
@@ -1585,7 +1585,7 @@
                 "open_issues": 103,
                 "owner": "sindresorhus",
                 "repo": "awesome",
-                "stars": 543938,
+                "stars": 544381,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1612,7 +1612,7 @@
                 "open_issues": 10,
                 "owner": "jnv",
                 "repo": "lists",
-                "stars": 11683,
+                "stars": 11686,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1630,7 +1630,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:58:40.116Z",
+    "last_updated": "2026-11-28T21:54:19.677Z",
     "original_repository_info": {
       "archived": false,
       "description": "🚗  A curated list of resources for learning about vehicle security and car hacking.",
@@ -1642,7 +1642,7 @@
       "open_issues": 8,
       "owner": "jaredthecoder",
       "repo": "awesome-vehicle-security",
-      "stars": 4803,
+      "stars": 4805,
       "topics": [
         "automotive",
         "awesome",
